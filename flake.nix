@@ -45,7 +45,7 @@
               just
               ruff
               (python3.withPackages (pp: [
-                pp.requests # for example
+                pp.torch # for example
               ]))
             ];
             shellHook = "";
